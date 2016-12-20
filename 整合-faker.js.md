@@ -8,3 +8,5 @@ faker.js 是一個可以透過 JavaScript 程式碼讓你大兩產生測試資�
 ```bash
 $ npm install faker
 ```
+###參考文件
+ - [Create a Mock REST API in Seconds for Prototyping your Frontend](https://coligo.io/create-mock-rest-api-with-json-server/)
